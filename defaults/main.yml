@@ -41,7 +41,6 @@ DISA_STIG_RHEL_09_213115: true
 DISA_STIG_RHEL_09_214010: true
 DISA_STIG_RHEL_09_214015: true
 DISA_STIG_RHEL_09_214020: true
-DISA_STIG_RHEL_09_214025: true
 DISA_STIG_RHEL_09_215010: true
 DISA_STIG_RHEL_09_215080: true
 DISA_STIG_RHEL_09_215100: true
@@ -89,6 +88,7 @@ DISA_STIG_RHEL_09_653095: true
 DISA_STIG_RHEL_09_653100: true
 DISA_STIG_RHEL_09_653120: true
 DISA_STIG_RHEL_09_672030: true
+DISA_STIG_RHEL_09_672055: true
 DISA_STIG_needed_rules: true
 accounts_password_pam_dcredit: true
 accounts_password_pam_lcredit: true
@@ -141,6 +141,8 @@ audit_perm_change_failed_ppc64le: true
 audit_perm_change_success: true
 audit_perm_change_success_aarch64: true
 audit_perm_change_success_ppc64le: true
+audit_service_management: true
+audit_service_management_ppc64le: true
 auditd_data_retention_flush: true
 auditd_freq: true
 auditd_log_format: true
